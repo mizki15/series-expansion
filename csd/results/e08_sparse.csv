@@ -1,0 +1,7 @@
+case,g,k,N,method,dense_dim,sparse_dim,dense_ms,sparse_ms,speedup,width
+normalized_log2,1,0,50,posterior,3,3,5.491,5.77,0.95,8.587e-102
+pi,2,0,50,posterior,6,3,16.641,6.976,2.39,3.643e-101
+catalan,2,1,50,posterior,12,6,33.555,14.445,2.32,1.394e-101
+one,4,2,50,posterior,36,9,190.87,27.713,6.89,1.19e-100
+two,4,2,50,posterior,36,18,165.578,46.188,3.58,1.255e-100
+four,4,2,50,posterior,36,36,168.146,88.266,1.9,1.265e-100

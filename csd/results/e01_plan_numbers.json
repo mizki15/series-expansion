@@ -1,0 +1,63 @@
+{
+ "euler_pi_20_abs_err": "7.25915e-7",
+ "leibniz_pi_20_abs_err": "0.0499688",
+ "euler_ratio_ok": true,
+ "sec5_2": [
+  {
+   "const": "pi",
+   "residual": "r1",
+   "q_upper": "1/3",
+   "J20_over_m": "1.716e-10",
+   "true_err": "1.63e-10"
+  },
+  {
+   "const": "pi",
+   "residual": "r2",
+   "q_upper": "1/17",
+   "J20_over_m": "1.671e-25",
+   "true_err": "1.336e-25"
+  },
+  {
+   "const": "log2",
+   "residual": "r1",
+   "q_upper": "1/3",
+   "J20_over_m": "1.366e-11",
+   "true_err": "1.013e-11"
+  },
+  {
+   "const": "log2",
+   "residual": "r2",
+   "q_upper": "1/17",
+   "J20_over_m": "3.681e-26",
+   "true_err": "2.481e-26"
+  },
+  {
+   "const": "catalan",
+   "residual": "r1",
+   "q_upper": "1/3",
+   "J20_over_m": "1.125e-10",
+   "true_err": "1.117e-10"
+  },
+  {
+   "const": "catalan",
+   "residual": "r2",
+   "q_upper": "1/17",
+   "J20_over_m": "6.862e-26",
+   "true_err": "6.572e-26"
+  },
+  {
+   "const": "zeta3",
+   "residual": "r1",
+   "q_upper": "1/3",
+   "J20_over_m": "9.297e-11",
+   "true_err": "9.176e-11"
+  },
+  {
+   "const": "zeta3",
+   "residual": "r2",
+   "q_upper": "1/17",
+   "J20_over_m": "4.507e-26",
+   "true_err": "4.127e-26"
+  }
+ ]
+}

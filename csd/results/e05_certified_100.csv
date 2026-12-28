@@ -1,0 +1,19 @@
+constant,design,q_upper,N,method,width,verified,ref_inside,eval_s,verify_s,certificate
+pi,chebyshev D=3 (optimal for linear B),0.010101010101010102,50,posterior,3.64e-101,True,True,0.0077,0.14,results/certificates/pi.json
+log2,chebyshev D=3 (optimal for linear B),0.010101010101010102,50,posterior,8.59e-102,True,True,0.0067,0.14,results/certificates/log2.json
+catalan,chebyshev D=3 (optimal for linear B),0.010101010101010102,50,posterior,1.39e-101,True,True,0.0158,0.14,results/certificates/catalan.json
+zeta2,chebyshev D=3 (optimal for linear B),0.010101010101010102,50,posterior,1.54e-101,True,True,0.0148,0.14,results/certificates/zeta2.json
+zeta3,chebyshev D=3 (optimal for linear B),0.010101010101010102,50,posterior,9.04e-102,True,True,0.0252,0.15,results/certificates/zeta3.json
+zeta5,chebyshev D=3 (optimal for linear B),0.010101010101010102,50,posterior,1.53e-101,True,True,0.0394,0.19,results/certificates/zeta5.json
+log(2),chebyshev D=3 (optimal for linear B),0.010101010101010102,50,posterior,8.59e-102,True,True,0.0069,0.13,results/certificates/log_2.json
+log(3),chebyshev D=3 (optimal for linear B),0.038461538461538464,70,posterior,1.05e-100,True,True,0.0097,0.3,results/certificates/log_3.json
+log(5),chebyshev D=3 (optimal for linear B),0.1111111111111111,104,posterior,1.32e-100,True,True,0.0153,0.64,results/certificates/log_5.json
+log(7),chebyshev D=3 (optimal for linear B),0.18243243243243243,136,posterior,1.04e-101,True,True,0.0256,1.36,results/certificates/log_7.json
+log(10),chebyshev D=3 (optimal for linear B),0.27499056959637874,178,posterior,7.01e-101,True,True,0.0496,4.0,results/certificates/log_10.json
+arctan(1/2),chebyshev D=3 (optimal for linear B),0.00034614053305642093,29,prior,4.35e-101,True,True,0.0042,0.04,results/certificates/arctan_1_2.json
+arctan(1/3),chebyshev D=3 (optimal for linear B),3.652434347492604e-05,22,posterior,1.31e-100,True,True,0.003,0.03,results/certificates/arctan_1_3.json
+arctan(1/5),chebyshev D=3 (optimal for linear B),1.885188264326017e-06,18,posterior,1.27e-106,True,True,0.0028,0.02,results/certificates/arctan_1_5.json
+arctan(2),chebyshev D=3 (optimal for linear B),0.1111111111111111,104,posterior,7.02e-101,True,True,0.0181,0.65,results/certificates/arctan_2.json
+arctan(5),chebyshev D=3 (optimal for linear B),0.5559113388123955,390,posterior,6.77e-101,True,True,0.4594,73.19,results/certificates/arctan_5.json
+pi_3sqrt3,"direct D=4, denominators <= 1e4",0.0042270315406552,42,posterior,1.68e-101,True,True,0.0142,0.21,results/certificates/pi_3sqrt3.json
+pi (via 1+x+x^2),3*sqrt(3) * certified C0,0.0042270315406552,42,posterior,8.74e-101,True,True,,,results/certificates/pi_3sqrt3.json
