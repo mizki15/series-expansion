@@ -1,0 +1,3 @@
+sign,raw_N,seed_N,independent_N,cached_N,joint_N,raw_ms,search_and_eval_ms,eval_ms,speedup
+1,613,296,605,422,149,523.9559,18.5879,0.3229,28.188
+-1,538,261,555,329,179,108.7915,30.0371,0.3236,3.6219
