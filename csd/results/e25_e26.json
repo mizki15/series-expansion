@@ -1,0 +1,43 @@
+{
+  "apery": {
+    "graphs": [
+      {
+        "level": "5",
+        "conductorBound": "5",
+        "degree": "2",
+        "components": 1
+      },
+      {
+        "level": "7",
+        "conductorBound": "7",
+        "degree": "3",
+        "components": 1
+      },
+      {
+        "level": "9",
+        "conductorBound": "9",
+        "degree": "3",
+        "components": 1
+      },
+      {
+        "level": "11",
+        "conductorBound": "11",
+        "degree": "5",
+        "components": 1
+      },
+      {
+        "level": "13",
+        "conductorBound": "13",
+        "degree": "6",
+        "components": 1
+      }
+    ],
+    "ell": "2",
+    "total": "15",
+    "kept": "10",
+    "recovery": "4",
+    "lower": "24"
+  },
+  "cases": 65535,
+  "sharp": 97
+}
